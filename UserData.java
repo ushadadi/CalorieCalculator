@@ -1,5 +1,5 @@
 // Data Transfer Object to hold user's information
-
+// New comment
 public class UserData {
     private String gender;
     private int age;
